@@ -1,0 +1,30 @@
+PluginHarbor 0.2.0-beta.1  |  Windows x64  |  MIT
+Independent third-party utility for OBS Studio. This preview is unsigned.
+Most of the code and documentation was generated with OpenAI Codex.
+
+ENGLISH
+Extract the entire ZIP to a separate folder. Run PluginHarbor.exe on Windows
+10/11 x64 with .NET Framework 4.8 or 4.8.1. Keep the .config beside the EXE.
+Confirm the OBS folder and portable mode. Back up important settings first.
+Close OBS before removing or restoring plugins. Check every preview path.
+All files in a dedicated plugin folder can be removed. Plugin settings are
+kept by default. Matching OBS manager records are backed up and removed for
+the last detected copy. Legacy shared dependencies and installer entries
+can remain. Use Backups to restore files. Deleting a backup is permanent.
+Keep the Backups folder private. It may contain credentials.
+Source, known limits and issues are in the PluginHarbor GitHub repository
+that hosts this release. Use the source archive for the matching tag.
+
+简体中文
+本工具独立开发，与 OBS 官方无隶属关系。当前为未签名测试版。
+多数代码和文档由 OpenAI Codex 生成。
+请完整解压到独立目录，保留同目录下的 .config 文件，运行 PluginHarbor.exe。
+先确认 OBS 根目录和便携模式，另行备份重要设置。卸载、恢复前请退出 OBS。
+请逐项检查预览。插件独立目录内的文件都会移除，默认保留插件个人配置。
+卸载最后一份已识别的同名插件时，会备份并清理对应的 OBS 管理记录。
+旧式共享依赖及安装器登记可能保留。在“备份与恢复”中可还原。
+删除备份不可撤销。备份可能包含凭据，请妥善保管。
+可在本次发布所在的 GitHub 仓库查看同版本源码、使用限制或提交问题。
+
+Local backup folder / 本地备份位置
+%LOCALAPPDATA%\ObsPluginManager\Backups

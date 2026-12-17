@@ -1,0 +1,15 @@
+bin/
+obj/
+artifacts/
+.vs/
+*.user
+dist/
+*.suo
+*.pfx
+*.key
+.env
+*.log
+local-scan.json
+Backups/
+settings.json
+Thumbs.db
