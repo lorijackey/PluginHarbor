@@ -1,4 +1,8 @@
-# PluginHarbor
+# PluginHarbor · 插件卸载与备份工具
+
+**PluginHarbor 是一款独立运行的 Windows 桌面软件，专门管理 OBS Studio 的第三方插件。** 你可以查看已安装的插件、版本和安装位置，卸载前还能逐项核对将要移除的文件和 OBS 管理记录。
+
+卸载前，软件会自动创建并校验本地备份。插件设置默认保留，想重新使用插件时，可以在“备份与恢复”中还原。界面支持简体中文和英文。
 
 [English](README.md) · [更新记录](CHANGELOG.md) · [参与开发](CONTRIBUTING.md) · [安全问题](SECURITY.md) · [MIT 许可证](LICENSE)
 
@@ -8,9 +12,9 @@
 
 图中为示例插件。下载包不含 OBS Studio 或第三方插件。项目由维护者提出需求并试用早期版本，主要代码、界面、测试和文档由 OpenAI Codex 生成。
 
-原生 Windows 桌面应用，使用 C#、WPF 和 .NET Framework 4.8，无第三方运行时依赖。枚举已安装的 OBS 模块，预览归属明确的文件，并提供备份卸载与恢复。v0.2 增加 OBS 插件管理记录清理、备份清理入口和中英文界面。
-
 ## 运行与开发
+
+项目使用 C#、WPF 和 .NET Framework 4.8，无第三方运行时依赖。
 
 从 GitHub Releases 下载 `PluginHarbor-0.2.0-beta.1-win-x64.zip`，完整解压后双击 `PluginHarbor.exe`。从源码构建时，程序位于 `bin` 目录。普通扫描无需管理员权限。卸载 Program Files 等受保护目录中的插件若提示权限不足，关闭程序，右键以管理员身份运行，然后重新扫描、预览。
 

@@ -1,10 +1,12 @@
-# PluginHarbor
+# PluginHarbor · Plugin Uninstaller & Backup Tool
+
+**PluginHarbor is a standalone Windows app for managing third-party OBS Studio plugins.** It lists installed plugins, shows where they are installed, and previews the files and OBS records that will be removed.
+
+Before uninstalling a plugin, PluginHarbor creates and verifies a local backup. You can restore the plugin later from **Backups**. Plugin settings are kept by default.
 
 [简体中文](README.zh-CN.md) · [Changes](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
 
-An independent Windows desktop utility for inspecting, backing up, removing and restoring OBS Studio plugins. Choose English or Simplified Chinese in the sidebar.
-
-**Public preview · v0.2.0-beta.1** · Windows 10/11 x64 · .NET Framework 4.8 or 4.8.1 · [MIT](LICENSE)
+**Public preview · v0.2.0-beta.1** · Windows 10/11 x64 · .NET Framework 4.8 or 4.8.1 · English / 简体中文 · [MIT](LICENSE)
 
 ![PluginHarbor showing an example plugin library](docs/preview-en.png)
 
